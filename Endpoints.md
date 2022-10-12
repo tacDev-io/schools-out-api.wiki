@@ -1,5 +1,6 @@
 ### Base development URL: http://localhost:1337
 
+# User Endpoints
 ***
 ### GET /ping
 *Health Check* <br/>
