@@ -36,7 +36,7 @@
 * lastName: string
 * grade: number
 * mode: string // options: [“WALK”, “BUS”, “CAR”]
-* status: string // ex. “PRESENT”, “ABSENT”, “DISMISSED”, “OTHERNOTES”
+* status: string // ex. “PRESENT”,  “ABSENT”,  “DISMISSED”,  “OTHERNOTES”
 * campus: Campus
 * teacher: User
 * car: Car
